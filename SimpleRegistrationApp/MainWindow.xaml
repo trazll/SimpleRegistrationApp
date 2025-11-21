@@ -1,0 +1,63 @@
+﻿<Window x:Class="SimpleRegistrationApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SimpleRegistrationApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="80"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" 
+                   Text="Регистрация" 
+                   FontSize="30" 
+                   FontWeight="Bold" 
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"/>
+        <TextBlock Text="Имя:"
+                   FontSize="18"
+                   Height="30"
+                   Grid.Row="1"
+                   TextAlignment="Left"
+                   Margin="210,8,520,12" RenderTransformOrigin="0.207,0.436"/>
+        <TextBlock Text="Возраст:"
+                   FontSize="18"
+                   Height="30"
+                   Grid.Row="2"
+                   TextAlignment="Left"
+                   Margin="210,8,505,12"/>
+        <TextBlock Text="Пароль:"
+                   FontSize="18"
+                   Height="30"
+                   Grid.Row="3"
+                   TextAlignment="Left"
+                   Margin="210,8,505,12"/>
+        <TextBox x:Name="name_"
+                 Height="35"
+                 Grid.Row="1"
+                 FontSize="16" Margin="300,8,309,8"/>
+        <TextBox x:Name="age_"
+                 Height="35"
+                 Grid.Row="2"
+                 FontSize="16"
+                 Margin="300,8,309,7"/>
+        <PasswordBox
+                 x:Name="pass_"
+                 Height="35"
+                 Grid.Row="3"
+                 FontSize="16" Margin="300,8,309,8"/>
+        <Button Grid.Row="4" 
+                Content="Зарегистрироваться" 
+                Width="220" Height="45" 
+                FontSize="18" 
+                Click="Register"
+                HorizontalAlignment="Center"/>
+    </Grid>
+</Window>
